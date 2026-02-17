@@ -1,7 +1,9 @@
+import NavBar from './components/navbar';
+
 export default function App() {
   return (
-    <div>
-      <h1 className='text-red-500'>Habit Garden</h1>
-    </div>
+    <main>
+      <NavBar />
+    </main>
   );
 }

@@ -88,7 +88,7 @@ export default function App() {
       <div>
         <p className='w-fit mx-auto border border-amber-800 rounded-md p-4 bg-amber-400 text-amber-900 font-bold text-lg'>
           <BubblesIcon className='inline mr-2 text-blue-500' />
-          Water a plant and help it grow!
+          Water a habit and help it grow!
         </p>
       </div>
     </main>

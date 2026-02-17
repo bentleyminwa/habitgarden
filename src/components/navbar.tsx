@@ -1,7 +1,11 @@
 import { SproutIcon, User2Icon } from 'lucide-react';
 import { Button } from './ui/button';
 
-export default function NavBar() {
+interface NavBarProps {
+  onReset: () => void;
+}
+
+export default function NavBar({ onReset }: NavBarProps) {
   return (
     <nav className='bg-white text-gray-900 border-b py-4 px-8 backdrop-blur supports-backdrop-filter:bg-white/50 sticky top-0 z-50'>
       <div className='container mx-auto flex items-center justify-between'>
@@ -12,7 +16,7 @@ export default function NavBar() {
 
         <div className='flex items-center gap-2'>
           <User2Icon />
-          <Button>Reset</Button>
+          <Button onClick={onReset}>Reset</Button>
         </div>
       </div>
     </nav>
